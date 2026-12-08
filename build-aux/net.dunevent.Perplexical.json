@@ -1,0 +1,54 @@
+{
+    "app-id": "net.dunevent.Perplexical",
+    "runtime": "org.gnome.Platform",
+    "runtime-version": "51",
+    "sdk": "org.gnome.Sdk",
+    "sdk-extensions": [
+        "org.freedesktop.Sdk.Extension.rust-stable"
+    ],
+    "command": "perplexical",
+    "finish-args": [
+        "--share=ipc",
+        "--socket=wayland",
+        "--socket=fallback-x11",
+        "--device=dri"
+    ],
+    "build-options": {
+        "append-path": "/usr/lib/sdk/rust-stable/bin"
+    },
+    "modules": [
+        {
+            "name": "perplexical",
+            "buildsystem": "simple",
+            "build-options": {
+                "build-args": [
+                    "--share=network"
+                ],
+                "env": {
+                    "CARGO_HOME": "/run/build/perplexical/cargo"
+                }
+            },
+            "build-commands": [
+                "cargo build --release --locked",
+                "install -Dm755 target/release/perplexical /app/bin/perplexical",
+                "install -Dm644 data/net.dunevent.Perplexical.desktop /app/share/applications/net.dunevent.Perplexical.desktop",
+                "install -Dm644 data/net.dunevent.Perplexical.metainfo.xml /app/share/metainfo/net.dunevent.Perplexical.metainfo.xml",
+                "install -Dm644 data/icons/hicolor/scalable/apps/net.dunevent.Perplexical.svg /app/share/icons/hicolor/scalable/apps/net.dunevent.Perplexical.svg",
+                "install -Dm644 data/icons/hicolor/symbolic/apps/net.dunevent.Perplexical-symbolic.svg /app/share/icons/hicolor/symbolic/apps/net.dunevent.Perplexical-symbolic.svg"
+            ],
+            "sources": [
+                {
+                    "type": "dir",
+                    "path": "..",
+                    "skip": [
+                        "target",
+                        ".flatpak",
+                        ".flatpak-builder",
+                        ".git",
+                        "dist"
+                    ]
+                }
+            ]
+        }
+    ]
+}

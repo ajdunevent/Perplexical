@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>net.dunevent.Perplexical</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Perplexical</name>
+  <summary>Swap letters until every row and column spells a word</summary>
+  <developer id="net.dunevent">
+    <name>Perplexical Contributors</name>
+  </developer>
+  <description>
+    <p>
+      A word puzzle on a grid of crossing words. The letters start mixed up; swap them
+      two at a time until every full row and column spells a word. After each swap,
+      every letter shows whether it is in its right place, belongs elsewhere in its word,
+      or isn’t needed there at all.
+    </p>
+    <ul>
+      <li>Endless puzzles in a standard 5×5 grid or a large 7×7 grid</li>
+      <li>Words in twelve languages</li>
+      <li>Drag letters to swap them, or tap two in turn</li>
+      <li>Hints that point out the next swap</li>
+      <li>Undo, redo, and restart</li>
+      <li>Seeds you can share so a friend can play the same puzzle</li>
+    </ul>
+    <p>Based on Gridle for Android by Bill Farmer.</p>
+  </description>
+  <launchable type="desktop-id">net.dunevent.Perplexical.desktop</launchable>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://dev.dunevent.net/aj/Perplexical/raw/branch/main/docs/screenshots/game.png</image>
+      <caption>A puzzle in progress</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://dev.dunevent.net/aj/Perplexical/raw/branch/main/docs/screenshots/hint.png</image>
+      <caption>A hint pointing out the next swap</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://dev.dunevent.net/aj/Perplexical/raw/branch/main/docs/screenshots/help.png</image>
+      <caption>How to Play</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://dev.dunevent.net/aj/Perplexical/raw/branch/main/docs/screenshots/solved.png</image>
+      <caption>A solved puzzle</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://dev.dunevent.net/aj/Perplexical/raw/branch/main/docs/screenshots/wide.png</image>
+      <caption>A large puzzle in a wide window</caption>
+    </screenshot>
+  </screenshots>
+  <url type="homepage">https://dev.dunevent.net/aj/Perplexical</url>
+  <url type="bugtracker">https://dev.dunevent.net/aj/Perplexical/issues</url>
+  <url type="vcs-browser">https://dev.dunevent.net/aj/Perplexical</url>
+  <url type="donation">https://dunevent.net/donate</url>
+  <content_rating type="oars-1.1"/>
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <control>touch</control>
+  </supports>
+  <releases>
+    <release version="0.1.0" date="2026-12-07"/>
+  </releases>
+</component>
