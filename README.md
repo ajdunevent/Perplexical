@@ -76,6 +76,10 @@ cargo test
 
 The word lists in `data/words/` come from Gridle for Android (GPL-3.0). `build-aux/import-words.py` rebuilds them from Gridle's `src/main/assets`: it lowercases them, strips accents, and folds Greek final sigma into sigma. The words are otherwise as Gridle has them.
 
+## Feedback and support
+
+Bugs and ideas are welcome in the [issue tracker](https://dev.dunevent.net/aj/Perplexical/issues). If you would like to support the work, [donations](https://dunevent.net/donate) are appreciated.
+
 ## AI Disclaimer
 
 This project has relied extensively on AI-assisted development, primarily Anthropic's Claude (various models), under human direction and manual testing.

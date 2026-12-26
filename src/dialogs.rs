@@ -184,12 +184,12 @@ pub fn about(parent: &impl IsA<gtk::Widget>) {
     let about = adw::AboutDialog::builder()
         .application_name("Perplexical")
         .application_icon(crate::APP_ID)
-        .developer_name("Perplexical Contributors")
+        .developer_name("Perplexical contributors")
         .version(env!("CARGO_PKG_VERSION"))
         .website("https://dev.dunevent.net/aj/Perplexical")
         .issue_url("https://dev.dunevent.net/aj/Perplexical/issues")
         .license_type(gtk::License::Gpl30)
-        .copyright("© 2026 Perplexical Contributors")
+        .copyright("© 2026 Perplexical contributors")
         .build();
     about.add_acknowledgement_section(
         Some("Based On"),

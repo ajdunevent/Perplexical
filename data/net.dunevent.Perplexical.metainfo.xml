@@ -6,8 +6,9 @@
   <name>Perplexical</name>
   <summary>Swap letters until every row and column spells a word</summary>
   <developer id="net.dunevent">
-    <name>Perplexical Contributors</name>
+    <name>Perplexical contributors</name>
   </developer>
+  <update_contact>aj@dunevent.net</update_contact>
   <description>
     <p>
       A word puzzle on a grid of crossing words. The letters start mixed up; swap them
@@ -53,6 +54,10 @@
   <url type="vcs-browser">https://dev.dunevent.net/aj/Perplexical</url>
   <url type="donation">https://dunevent.net/donate</url>
   <content_rating type="oars-1.1"/>
+  <branding>
+    <color type="primary" scheme_preference="light">#f9e7b5</color>
+    <color type="primary" scheme_preference="dark">#5c4400</color>
+  </branding>
   <requires>
     <display_length compare="ge">360</display_length>
   </requires>
@@ -62,6 +67,15 @@
     <control>touch</control>
   </supports>
   <releases>
+    <release version="0.1.1" date="2026-12-24">
+      <description>
+        <p>Metainfo updates.</p>
+        <ul>
+          <li>An update contact</li>
+          <li>Brand colours</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.1.0" date="2026-12-07"/>
   </releases>
 </component>
